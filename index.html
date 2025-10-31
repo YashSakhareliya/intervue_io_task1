@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Technical Interview Resources — Intervue Clone</title>
+
+  <!-- Google Font: Sora -->
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <span>intɛrvuɛ</span>
+      </div>
+
+      <div style="display:flex; gap:0; align-items:center;">
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+        <nav class="nav-actions" aria-label="Main actions">
+          <button class="btn">👤 Become an Interviewer ▼</button>
+          <button class="btn">Features</button>
+          <button class="btn">Pricing</button>
+          <button class="btn">Start a trial</button>
+          <button class="btn">Login</button>
+          <button class="btn primary">Sign up</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero / Search -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Technical Interview Resources</h1>
+      <p>Find all the technical interview resources here</p>
+
+      <div class="search-wrap">
+        <div class="search" role="search">
+          <input id="searchInput" placeholder="Search for resource here..." aria-label="Search resources">
+          <button id="searchBtn" aria-label="Search">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid of resource cards -->
+    <section>
+      <div class="grid-resources" id="resourcesGrid">
+        <!-- Row 1 -->
+        <article class="card">
+          <div class="meta">
+            <span class="badge easy">Easy</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge medium">Medium</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge hard">Hard</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <!-- Row 2 -->
+        <article class="card">
+          <div class="meta">
+            <span class="badge easy">Easy</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge medium">Medium</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge hard">Hard</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <!-- Row 3 -->
+        <article class="card">
+          <div class="meta">
+            <span class="badge easy">Easy</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge medium">Medium</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge hard">Hard</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <!-- Row 4 -->
+        <article class="card">
+          <div class="meta">
+            <span class="badge easy">Easy</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge medium">Medium</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+
+        <article class="card">
+          <div class="meta">
+            <span class="badge hard">Hard</span>
+            <small class="muted">DATA STRUCTURES & ALGORITHMS</small>
+          </div>
+          <h3>Design a Free Food App</h3>
+          <p>We created this guide after speaking with our community of interviewers who conduct thousands of interviews every month. We covered how to approach...</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="section" aria-labelledby="sec-title">
+      <h2 id="sec-title">Security is our top priority</h2>
+      <p class="sec-subtitle">Intervue serves startups to Fortune 500 companies with enterprise grade security baked in by design</p>
+
+      <div class="sec-grid">
+        <div class="sec-card sec-card-full">
+          <div class="icon">🔑</div>
+          <div class="sec-content">
+            <h4>Security</h4>
+            <p>Protecting your data at every layer is fundamental to how Intervue works</p>
+          </div>
+          <a href="#" class="arrow-link">→</a>
+        </div>
+
+        <div class="sec-card sec-card-full">
+          <div class="icon">📋</div>
+          <div class="sec-content">
+            <h4>Compliances</h4>
+            <p>Enterprise grade compliance commitments where we have established controls to adhere to those commitments</p>
+          </div>
+          <a href="#" class="arrow-link">→</a>
+        </div>
+
+        <div class="sec-card-stack">
+          <div class="sec-card sec-card-half">
+            <div class="icon">🚀</div>
+            <div class="sec-content">
+              <h4>Intervue for Startups</h4>
+            </div>
+            <a href="#" class="arrow-link">→</a>
+          </div>
+
+          <div class="sec-card sec-card-half">
+            <div class="icon">🌐</div>
+            <div class="sec-content">
+              <h4>Intervue for Enterprises</h4>
+            </div>
+            <a href="#" class="arrow-link">→</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      <div class="testimonial">
+        <div class="test-img">
+          <img src="images/niket-gupta.png" alt="Niket Gupta - Customer testimonial">
+          <div class="test-label">
+            <strong>Niket Gupta</strong><br>
+            <span>Head of Acquisition, Yubi</span>
+          </div>
+        </div>
+        <div class="test-text">
+          <p>"After interviewing candidates on Intervue, we were able to convert at least 8% of people from our application base to hires."</p>
+          <div class="test-author">
+            <strong>Niket Gupta</strong><br>
+            <span class="muted">Group head of talent acquisition, Yubi</span>
+          </div>
+          <a href="#" class="test-link">See more customer stories →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore more products -->
+    <section class="products-section">
+      <h3>Explore more products on intervue</h3>
+      <div class="products">
+        <div class="product-card">
+          <div class="product-header">
+            <span class="product-badge">🔴 Recording Interviews</span>
+          </div>
+          <div class="product-img">
+            <img src="images/on-demand.png" alt="On-demand Interviews">
+          </div>
+          <h5>On-demand</h5>
+          <p>Save 90% of engineering & recruitment bandwidth — outsource candidate interviews to us.</p>
+          <a href="#">Know more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-header">
+            <span class="product-badge">📹 Call Recording</span>
+          </div>
+          <div class="product-img">
+            <img src="images/live-interview.png" alt="Live Interviews">
+          </div>
+          <h5>Live Interviews</h5>
+          <p>Assess candidates in real-time with our live coding environment & integrated video calls.</p>
+          <a href="#">Know more →</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-header">
+            <span class="product-badge">📊 Adhere's report for false statistics</span>
+          </div>
+          <div class="product-img">
+            <img src="images/assesment.png" alt="Assessments">
+          </div>
+          <h5>Assessments</h5>
+          <p>Give questions in Argentina</p>
+          <a href="#">Know more →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="faq-container">
+        <div class="faq-sidebar">
+          <h3 id="faq-title">FAQs</h3>
+          <p class="faq-subtitle">Have any asked questions to clear all your doubts</p>
+          <div class="faq-contact">
+            <p class="faq-contact-text">How can I Docodeit?</p>
+            <p class="faq-phone">📞 Talk to us: <a href="tel:+918750032222">+91-8750032222</a></p>
+          </div>
+        </div>
+        
+        <div class="faq-content">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <button class="acc-btn" aria-expanded="false">
+                <span>How do I schedule an interview?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-content">You can schedule interviews via the dashboard; pick a slot and invite participants. Our intuitive interface makes it easy to manage your interview schedule.</div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="acc-btn" aria-expanded="false">
+                <span>Will I be charged per interview?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-content">We have both subscription and pay-per-use models. Check our Pricing page for detailed information about our flexible payment options.</div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="acc-btn" aria-expanded="false">
+                <span>Can I get a trial for On-demand interviews?</span>
+                <span class="acc-icon">+</span>
+              </button>
+              <div class="acc-content">Yes — contact our sales team or request a trial directly. We offer a comprehensive trial period to help you experience the full power of our platform.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+        <div class="footer-grid-main">
+          <div class="footer-brand-section">
+            <div class="footer-brand">intɛrvuɛ</div>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook">Facebook</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="LinkedIn">Linkedin</a>
+              <a href="#" aria-label="Pinterest">Pinterest</a>
+            </div>
+            <p class="footer-tagline">Hire better & faster</p>
+            <div class="footer-newsletter">
+              <input type="email" placeholder="Enter your email address">
+              <button class="newsletter-btn">→</button>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">So gehts</a></li>
+              <li><a href="#">Erfahrung</a></li>
+              <li><a href="#">Aligner</a></li>
+              <li><a href="#">Preise</a></li>
+              <li><a href="#">Standorte</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Lift Media</a></li>
+              <li><a href="#">Offene Stellen</a></li>
+              <li><a href="#">Presse kit</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Prodcuct</h4>
+            <ul>
+              <li><a href="#">Gratis Termin</a></li>
+              <li><a href="#">Freunde einladen</a></li>
+              <li><a href="#">Patienteninforma</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Lift Media</a></li>
+              <li><a href="#">Offene Stellen</a></li>
+              <li><a href="#">Presse kit</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2023 Intervue. Crafted by great minds.</p>
+          <div class="footer-legal-links">
+            <a href="#">Datenschutz</a>
+            <a href="#">Impressum</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">AGBs</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
